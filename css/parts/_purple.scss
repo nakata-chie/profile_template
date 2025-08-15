@@ -1,0 +1,132 @@
+body.purple {
+
+    /* mainvisual */
+    #mainvisual {
+
+        h1 {
+            color: #B9A9EF;
+            text-shadow: 5px 0px 0px #7F5BB0;
+        }
+
+        img {
+            border-right: 10px solid #B9A9EF;
+            border-bottom: 10px solid #B9A9EF;
+        }
+    }
+
+    /* profile */
+    #profile-area {
+
+        h2 {
+            color: #B9A9EF;
+        }
+
+        .profile-list {
+
+            .profile-item {
+
+                dt {
+                    border-left: solid 5px #B9A9EF;
+                    background-color: rgba(185, 169, 239, 0.5);
+                }
+            }
+        }
+    }
+
+    /* sns */
+    #sub-contents {
+        #sns {
+            .sns-box {
+                border: 3px solid #B9A9EF;
+
+                ul {
+                    li {
+                        i {
+                            &:hover {
+                                color: #B9A9EF;
+                            }
+                        }
+                    }
+                }
+
+                .url {
+                    p {
+                        a {
+                            &:hover {
+                                color: #B9A9EF;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        /* message */
+        #message {
+            .message-box {
+                border: 3px solid #B9A9EF;
+            }
+        }
+    }
+
+    /*  項目共通  */
+    .category-title {
+        background-color: #B9A9EF;
+    }
+
+    /* gallery */
+    .slider {
+        .slick-item {
+            img {
+                border-right: 5px solid #B9A9EF;
+                border-bottom: 5px solid #B9A9EF;
+            }
+        }
+    }
+
+    /* 写真不足時のダミーレイアウト */
+    .dummy-frame {
+        border: 5px dotted #B9A9EF;
+
+        &::after {
+            color: #B9A9EF;
+        }
+    }
+
+    /* スライダー矢印 */
+    .prev-arrow,
+    .next-arrow {
+        border: 1px solid #B9A9EF;
+    }
+
+    .prev-arrow:hover,
+    .next-arrow:hover {
+        background: #B9A9EF;
+    }
+
+
+    .prev-arrow::before,
+    .next-arrow::before {
+        border-right: 4px solid #B9A9EF;
+        border-top: 4px solid #B9A9EF;
+    }
+
+    .prev-arrow:hover::before,
+    .next-arrow:hover::before {
+        border-right: 4px solid #fff;
+        border-top: 4px solid #fff;
+    }
+
+
+
+    .slick-dots {
+        li.slick-active button {
+            background-color: #B9A9EF;
+        }
+    }
+
+    /* モーダル */
+    .simple-modal {
+        background-color: rgba(185, 169, 239, 0.8);
+    }
+}

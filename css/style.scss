@@ -1,0 +1,106 @@
+@charset "UTF-8";
+@use 'parts/mixin' as m;
+@import 'parts/_basic';
+@import 'parts/_pink';
+@import 'parts/_blue';
+@import 'parts/_purple';
+
+/* 追加項目 */
+#gallery-area {
+    position: relative;
+}
+
+.slide-text {
+    width: 100%;
+    text-align: center;
+    position: absolute;
+    bottom: -70px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 14px;
+}
+
+#correction-area {
+    margin-top: 100px;
+
+    .btn-text {
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .tab {
+        display: none;
+    }
+
+    .btn {
+        display: block;
+        margin-inline: auto;
+        margin-block: 24px;
+
+        a {
+            position: relative;
+            font-size: 14px;
+            color: #FFA6C9;
+            border: 2px solid #FFA6C9;
+            border-radius: 20px;
+            padding: 8px 40px 8px 32px;
+
+            &::after {
+                content: "";
+                position: absolute;
+                top: 50%;
+                right: 20px;
+                width: 10px;
+                height: 10px;
+                border-top: 2px solid #FFA6C9;
+                border-right: 2px solid #FFA6C9;
+                transform: translateY(-50%) rotate(45deg);
+            }
+
+            &:hover {
+                color: #fff;
+                background-color: #FFA6C9;
+
+                &::after {
+                    border-top: 2px solid #fff;
+                    border-right: 2px solid #fff;
+                }
+            }
+        }
+    }
+}
+
+@include m.tab {
+    #correction-area {
+        .pc {
+            display: none;
+        }
+
+        .tab {
+            display: block;
+        }
+    }
+}
+
+@include m.large-screen {
+    #correction-area {
+        padding-bottom: 80px;
+    }
+}
+
+
+@include m.pc {
+    .wrapper {
+        padding-inline: 4%;
+    }
+}
+
+@include m.pro-tab {
+    .wrapper {
+        padding-inline: 6%;
+    }
+}
+
+.url p {
+    padding-top: 16px;
+}

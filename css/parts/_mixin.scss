@@ -1,0 +1,43 @@
+$smallest-screen: 320px; 
+$small-screen: 375px; 
+$large-screen: 480px; 
+$tab: 768px; 
+$pro-tab: 834px; 
+$pc: 1024px; 
+
+
+@mixin smallest-screen {
+    @media screen and (max-width: #{$smallest-screen}) {
+        @content;
+    }
+}
+
+@mixin small-screen {
+    @media screen and (max-width: #{$small-screen}) {
+        @content;
+    }
+}
+
+@mixin large-screen {
+    @media screen and (max-width: #{$large-screen}) {
+        @content;
+    }
+}
+
+@mixin tab {
+    @media screen and (max-width: #{$tab}) {
+        @content;
+    }
+}
+
+@mixin pro-tab {
+    @media screen and (max-width: #{$pro-tab}) {
+        @content;
+    }
+}
+
+@mixin pc {
+    @media screen and (max-width: #{$pc}) {
+        @content;
+    }
+}
